@@ -20,7 +20,7 @@ https://make-shine.monikajaiswal200.workers.dev/
 - HTML5
 - CSS3
 - JavaScript
-- [Add backend technologies if applicable]
+
 
 ## Project Type
 Beauty Salon Website
