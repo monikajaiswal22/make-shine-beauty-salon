@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make & Shine | Premier Beauty Salon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-bar-info">
+                <span><i class="fas fa-map-marker-alt"></i> Pisachmochan Road, Chetganj, Varanasi</span>
+                <span><i class="fas fa-clock"></i> Mon - Sat: 11:00 AM - 8:00 PM</span>
+            </div>
+            <div class="top-bar-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/918090462090"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <h1>Make & Shine</h1>
+                <span>Beauty Salon</span>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <a href="appointment.html" class="btn header-btn">Book Appointment</a>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Floating Sidebar -->
+    <div class="side-contact">
+        <a href="https://wa.me/918090462090" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:08090462090" class="call"><i class="fas fa-phone"></i></a>
+        <a href="appointment.html" class="book"><i class="fas fa-calendar-check"></i></a>
+    </div>
+
+        <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <!-- Animation: Left se aayega -->
+            <div class="hero-text animate-fade-right">
+                <h2 class="script-title">Enhance Your</h2>
+                <h1 class="main-title">BEAUTY</h1>
+                <h3>Elevate Your Confidence</h3>
+                <p>We bring out the best in you with our premium beauty & salon services in Varanasi.</p>
+                <div class="hero-buttons">
+                    <a href="appointment.html" class="btn">Book Appointment</a>
+                    <a href="services.html" class="btn btn-outline"><i class="fas fa-play"></i> Explore Services</a>
+                </div>
+            </div>
+            
+            <!-- Animation: Right se aayega (VIDEO) -->
+            <div class="hero-video-container animate-fade-left">
+                <video autoplay loop muted playsinline class="hero-main-video">
+                    <!-- APNI VIDEO KA NAAM YAHAN DALEIN -->
+                    <source src="video.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6 Services Section -->
+    <section class="services section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <h3>What We Offer</h3>
+                <h2>OUR SERVICES</h2>
+            </div>
+            <div class="services-grid">
+                <!-- 1 -->
+                <div class="service-card animate-card">
+                    <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=400&q=60" alt="Hair">
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-cut"></i></div>
+                        <h4>HAIR STYLING</h4>
+                        <p>Hair cut, styling, coloring, smoothing & more.</p>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="service-card animate-card">
+                    <img src="bridalmakeup.jpg" alt="Makeup">
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-magic"></i></div>
+                        <h4>MAKEUP</h4>
+                        <p>Bridal, party & engagement makeup services.</p>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="service-card animate-card">
+                    <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=400&q=60" alt="Skin">
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-spa"></i></div>
+                        <h4>FACIALS</h4>
+                        <p>Rejuvenate your skin with our premium facials.</p>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="service-card animate-card">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?auto=format&fit=crop&w=400&q=60" alt="Nails">
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-hand-sparkles"></i></div>
+                        <h4>NAILS</h4>
+                        <p>Manicure, pedicure, nail art & extensions.</p>
+                    </div>
+                </div>
+                <!-- 5 -->
+                <div class="service-card animate-card">
+                    <img src="heromakeup.jpg" alt="Bridal">
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-crown"></i></div>
+                        <h4>BRIDAL</h4>
+                        <p>Complete bridal packages for your big day.</p>
+                    </div>
+                </div>
+                <!-- 6 -->
+                <div class="service-card animate-card">
+                    <img src="waxing.jpg" alt="Waxing">
+                    <div class="card-content">
+                        <div class="icon-box"><i class="fas fa-feather"></i></div>
+                        <h4>WAXING</h4>
+                        <p>Full body waxing for smooth skin.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Offer Split -->
+    <section class="about-offer-grid">
+        <div class="about-content text-center animate-fade-right" style="display: flex; flex-direction: column; justify-content: center;">
+            <h3>About Us</h3>
+            <h2>WELCOME TO<br>MAKE & SHINE SALON</h2>
+            <p style="max-width: 500px; margin: 0 auto 20px;">At Make & Shine, we believe beauty is more than just looks – it's confidence, self-care and elegance. Our expert team is dedicated to providing top-quality services in a luxurious and relaxing environment.</p>
+            <div><a href="about.html" class="btn btn-outline">READ MORE</a></div>
+        </div>
+        <div class="offer-content animate-fade-left">
+            <h3>Special Offer</h3>
+            <h2>GET 20% OFF<br>ON YOUR FIRST VISIT</h2>
+            <p>Book your appointment today and experience the best in beauty care.</p>
+            <a href="appointment.html" class="btn">BOOK APPOINTMENT</a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container stats-grid">
+            <div class="stat-item">
+                <i class="fas fa-smile"></i>
+                <!-- Yahan data-target="5000" hai -->
+                <h3 class="counter" data-target="5000">0</h3>
+                <p>Happy Clients</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-cut"></i>
+                <h3 class="counter" data-target="15">0</h3>
+                <p>Expert Stylists</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-award"></i>
+                <h3 class="counter" data-target="10">0</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-star"></i>
+                <!-- Decimal ke liye data-decimal="true" zaroori hai -->
+                <h3 class="counter" data-target="4.7" data-decimal="true">0</h3>
+                <p>Google Rating</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Slider Section -->
+    <section class="section-padding animate-section" style="background: #fff;">
+        <div class="container">
+            <div class="section-title text-center">
+                <h3>Our Work</h3>
+                <h2>GALLERY</h2>
+            </div>
+            <div class="gallery-slider-container">
+                <div class="gallery-slide"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=400&q=60" alt="Gallery 1"></div>
+                <div class="gallery-slide"><img src="bridalmakeup.jpg" alt="Gallery 2"></div>
+                <div class="gallery-slide"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=400&q=60" alt="Gallery 3"></div>
+                <div class="gallery-slide"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?auto=format&fit=crop&w=400&q=60" alt="Gallery 4"></div>
+                <div class="gallery-slide"><img src="haircolor.webp" alt="Gallery 5"></div>
+                <div class="gallery-slide"><img src="waxing.jpg" alt="Gallery 6"></div>
+            </div>
+            <div class="text-center" style="margin-top: 20px;">
+                <a href="gallery.html" class="btn">VIEW MORE</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Reviews Slider -->
+    <section class="reviews section-padding animate-section" style="background: #fffafb;">
+        <div class="container">
+            <div class="section-title text-center">
+                <h3>What Our Clients Say</h3>
+                <h2>CLIENT REVIEWS</h2>
+            </div>
+            <div class="reviews-slider-wrapper">
+                <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+                
+                <div class="reviews-slider-track">
+                    <div class="review-slide-item">
+                        <div class="review-card-new">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&q=60" alt="Client">
+                            <div class="review-content">
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                <p>"Excellent service! The staff is so professional and friendly. My skin has never felt better."</p>
+                                <h5>— Aayesha Khan</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-slide-item">
+                        <div class="review-card-new">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=60" alt="Client">
+                            <div class="review-content">
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                <p>"Best salon in town! They made my bridal day even more special. Highly recommended."</p>
+                                <h5>— Sana Malik</h5>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-slide-item">
+                        <div class="review-card-new">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=150&q=60" alt="Client">
+                            <div class="review-content">
+                                <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                                <p>"I love their hair treatments and nail services. Always a relaxing experience."</p>
+                                <h5>— Mehak Ali</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo">Make & Shine</span>
+                    <p>Your beauty, our passion. We bring perfection to your style with premium services.</p>
+                    <div class="social-icons" style="margin-top: 15px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Hair Styling</a></li>
+                        <li><a href="#">Makeup</a></li>
+                        <li><a href="#">Facials</a></li>
+                        <li><a href="#">Nails</a></li>
+                        <li><a href="#">Bridal</a></li>
+                        <li><a href="#">Waxing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Pisachmochan Road, Chetganj, Varanasi</li>
+                        <li><i class="fas fa-phone"></i> 080904 62090</li>
+                        <li><i class="fas fa-envelope"></i> info@makeandshine.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Saturday: 11:00 AM - 8:00 PM</li>
+                        <li>Sunday: 11:00 AM - 6:00 PM</li>
+                    </ul>
+                    <a href="appointment.html" class="btn" style="margin-top: 15px; font-size: 12px; padding: 10px 20px;">BOOK APPOINTMENT</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Make & Shine Beauty Salon. All Rights Reserved. <i class="fas fa-heart" style="color:var(--primary-pink);"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

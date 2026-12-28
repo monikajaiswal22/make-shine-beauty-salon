@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Make & Shine</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Form specific styling */
+        .appointment-section {
+            background: linear-gradient(to right, #fdfbfb 0%, #fce4ec 100%);
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            padding: 60px 0;
+        }
+        .appointment-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .appointment-image {
+            background: url('https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=800&q=80') center/cover;
+            min-height: 500px;
+        }
+        .appointment-form {
+            padding: 50px;
+        }
+        .appointment-form h2 {
+            font-family: var(--font-heading);
+            color: var(--dark-color);
+            font-size: 28px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+        .appointment-form p {
+            font-size: 14px;
+            margin-bottom: 30px;
+            color: #666;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        /* Form Input Styling */
+        .form-group input, 
+        .form-group select, 
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: var(--font-body);
+            font-size: 14px;
+            outline: none;
+            transition: all 0.3s ease;
+            background: #fafafa;
+        }
+
+        .form-group input:focus, 
+        .form-group select:focus, 
+        .form-group textarea:focus {
+            border-color: var(--primary-pink);
+            background: #fff;
+            box-shadow: 0 0 10px rgba(240, 123, 150, 0.2);
+        }
+
+        /* Button Styling */
+        .btn-submit {
+            width: 100%; 
+            font-size: 16px; 
+            padding: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(240, 123, 150, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .appointment-wrapper { grid-template-columns: 1fr; }
+            .appointment-image { display: none; }
+            .appointment-form { padding: 30px 20px; }
+            .form-row { grid-template-columns: 1fr; gap: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-flex">
+            <div class="top-bar-info">
+                <span><i class="fas fa-map-marker-alt"></i> Pisachmochan Road, Chetganj, Varanasi</span>
+                <span><i class="fas fa-clock"></i> Mon - Sat: 11:00 AM - 8:00 PM</span>
+            </div>
+            <div class="top-bar-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/918090462090"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo">
+                <h1>Make & Shine</h1>
+                <span>Beauty Salon</span>
+            </div>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <a href="appointment.html" class="btn header-btn active-btn" style="background:#fff; color:var(--primary-pink);">Book Appointment</a>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <!-- Appointment Form Section -->
+    <section class="appointment-section">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <!-- Left Side Image -->
+                <div class="appointment-image"></div>
+                
+                <!-- Right Side Form -->
+                <div class="appointment-form">
+                    <h2>Book Your Visit</h2>
+                    <p>Fill out the form below and our team will contact you shortly to confirm your appointment.</p>
+                    
+                    <!-- Form (ID added for JavaScript) -->
+                    <form id="whatsappForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" name="firstName" placeholder="First Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" name="lastName" placeholder="Last Name" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="tel" name="phone" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" name="email" placeholder="Email Address (Optional)">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select name="service" required>
+                                    <option value="" disabled selected>Select Service</option>
+                                    <option value="Hair Styling & Color">Hair Styling & Color</option>
+                                    <option value="Makeup">Makeup</option>
+                                    <option value="Facials & Skin Care">Facials & Skin Care</option>
+                                    <option value="Nails & Waxing">Nails & Waxing</option>
+                                    <option value="Bridal Package">Bridal Package</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" name="date" required title="Select Appointment Date">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select name="time" required>
+                                    <option value="" disabled selected>Preferred Time</option>
+                                    <option value="Morning (10:00 AM - 1:00 PM)">Morning (10:00 AM - 1:00 PM)</option>
+                                    <option value="Afternoon (1:00 PM - 4:00 PM)">Afternoon (1:00 PM - 4:00 PM)</option>
+                                    <option value="Evening (4:00 PM - 8:00 PM)">Evening (4:00 PM - 8:00 PM)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <select name="stylist">
+                                    <option value="" disabled selected>Select Stylist</option>
+                                    <option value="Any Available">Any Available</option>
+                                    <option value="Senior Stylist">Senior Stylist</option>
+                                    <option value="Bridal Expert">Bridal Expert</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea name="message" rows="3" placeholder="Any Special Requests? (Optional)"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-submit">
+                            Confirm Appointment <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <span class="footer-logo">Make & Shine</span>
+                    <p>Your beauty, our passion. We bring perfection to your style with premium services.</p>
+                    <div class="social-icons" style="margin-top: 15px;">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="packages.html">Packages</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#">Hair Styling</a></li>
+                        <li><a href="#">Makeup</a></li>
+                        <li><a href="#">Facials</a></li>
+                        <li><a href="#">Nails</a></li>
+                        <li><a href="#">Bridal</a></li>
+                        <li><a href="#">Waxing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="contact-info-list">
+                        <li><i class="fas fa-map-marker-alt"></i> Pisachmochan Road, Chetganj, Varanasi</li>
+                        <li><i class="fas fa-phone"></i> 080904 62090</li>
+                        <li><i class="fas fa-envelope"></i> info@makeandshine.com</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Opening Hours</h4>
+                    <ul>
+                        <li>Monday - Saturday: 11:00 AM - 8:00 PM</li>
+                        <li>Sunday: 11:00 AM - 6:00 PM</li>
+                    </ul>
+                    <a href="appointment.html" class="btn" style="margin-top: 15px; font-size: 12px; padding: 10px 20px;">BOOK APPOINTMENT</a>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2026 Make & Shine Beauty Salon. All Rights Reserved. <i class="fas fa-heart" style="color:var(--primary-pink);"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
